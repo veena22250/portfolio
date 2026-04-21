@@ -1,0 +1,116 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg:#0a0a0f;
+  --card:#15151e;
+  --border:rgba(255,255,255,0.07);
+  --accent:#7c6dfa;
+  --text:#f0eff8;
+  --muted:#8b8a9e;
+  --nav-h:64px;
+  --px:2rem;
+}
+
+body {
+  font-family:'Outfit',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* NAV */
+nav {
+  position:fixed;
+  top:0;
+  width:100%;
+  height:var(--nav-h);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 var(--px);
+  background:#0a0a0f;
+  border-bottom:1px solid var(--border);
+}
+
+.nav-links {
+  display:flex;
+  list-style:none;
+}
+
+.nav-links a {
+  color:var(--muted);
+  text-decoration:none;
+  padding:0 1rem;
+}
+
+.nav-links a:hover {
+  color:var(--text);
+}
+
+.nav-cta {
+  background:var(--accent);
+  padding:8px 18px;
+  color:#fff;
+  text-decoration:none;
+  border-radius:6px;
+}
+
+/* HERO */
+#hero {
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  padding-top:100px;
+}
+
+.hero-grid {
+  display:grid;
+  grid-template-columns:1fr 300px;
+  gap:3rem;
+  padding:0 var(--px);
+}
+
+.hero-title {
+  font-size:3rem;
+}
+
+.hero-desc {
+  color:var(--muted);
+  margin:1rem 0;
+}
+
+.btn {
+  padding:12px 20px;
+  border-radius:8px;
+  text-decoration:none;
+}
+
+.btn-primary {
+  background:var(--accent);
+  color:white;
+}
+
+.btn-ghost {
+  border:1px solid var(--border);
+  color:var(--text);
+}
+
+/* PHOTO */
+.photo-wrap {
+  width:100%;
+  aspect-ratio:3/4;
+  border:1px solid var(--border);
+  border-radius:12px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  .hero-grid{
+    grid-template-columns:1fr;
+  }
+}
